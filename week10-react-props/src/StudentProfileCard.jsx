@@ -1,0 +1,1 @@
+export default function StudentProfileCard({name,studentId,major,year,gpa}){return <article className="profile-card"><div className="card-header"><h2>{name}</h2><span>ID: {studentId}</span></div><p><strong>Major:</strong> {major}</p><p><strong>Year:</strong> {year}</p><p><strong>GPA:</strong> {gpa}</p></article>}
